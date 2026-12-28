@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scene logo: the door</title>
+  <meta name="claude:search" content="Logo study for Scene: a dark app icon of a glowing arched door with a star inside and light spilling onto the floor, beside the scene. wordmark. Shows the icon on a phone home screen, a flat version in night, ivory and amber for small sizes, and the brand palette.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&family=Geist:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --night: #0e0f12; --ivory: #f7f5f0; --amber: #ffb84d; --blush: #c6928e; --slate: #6b7a8f; --muted: #9a958c; --line: rgba(255,255,255,.08); }
+    * { box-sizing: border-box; min-width: 0; }
+    body { margin: 0; background: var(--night); color: var(--ivory); font: 16px/1.55 Geist, system-ui, sans-serif; overflow-x: clip; }
+    .wrap { width: min(1100px, 100% - 32px); margin: 0 auto; }
+    .hero { position: relative; overflow: hidden; padding: 64px 0 72px; isolation: isolate; }
+    .hero::before { content: ""; position: absolute; z-index: -1; right: -30%; top: -60%; width: 120%; height: 120%; border-radius: 50%;
+      border-top: 2px solid rgba(255,184,77,.55); box-shadow: 0 -30px 80px -30px rgba(255,184,77,.45); }
+    .lock { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px; }
+    .lock img { width: clamp(150px, 26vw, 260px); height: auto; filter: drop-shadow(0 30px 60px rgba(255,160,60,.18)); }
+    .rule { width: 1px; align-self: stretch; background: var(--line); }
+    .word { font: 500 clamp(64px, 12vw, 148px)/1 Outfit, sans-serif; letter-spacing: -0.045em; position: relative; display: inline-block; padding-right: .14em; }
+    .word svg { position: absolute; width: .24em; height: .24em; right: -.04em; top: .06em; color: var(--amber); filter: drop-shadow(0 0 12px rgba(255,184,77,.8)); }
+    h2 { font: 500 14px/1 Geist, sans-serif; color: var(--muted); margin: 0 0 22px; }
+    section { padding: 48px 0; border-top: 1px solid var(--line); }
+    .row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 28px; }
+    .row figure { margin: 0; text-align: center; }
+    .row figcaption { color: var(--muted); font-size: 13px; margin-top: 10px; }
+    .tile { width: 132px; height: 132px; border-radius: 30px; display: grid; place-items: center; }
+    .tile.ivory { background: var(--ivory); color: var(--night); }
+    .tile.night { background: #17161b; color: var(--ivory); border: 1px solid var(--line); }
+    .tile.amber { background: var(--amber); color: var(--night); }
+    .tile svg { width: 62%; height: 62%; }
+    .sw { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; }
+    .sw div { border-radius: 18px; height: 96px; padding: 12px; display: flex; align-items: flex-end; font-size: 13px; }
+    .phone { width: 300px; max-width: 100%; border-radius: 36px; padding: 26px 20px; background: linear-gradient(160deg, #3a2a4a, #1b1a2a 55%, #2a1c14); border: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px 10px; }
+    .app { text-align: center; font-size: 11px; color: rgba(255,255,255,.85); }
+    .app i { display: block; aspect-ratio: 1; border-radius: 23%; background: rgba(255,255,255,.12); margin-bottom: 6px; }
+    .app img { display: block; width: 100%; margin-bottom: 6px; }
+    .tab { display: inline-flex; align-items: center; gap: 8px; background: #23222a; border-radius: 10px 10px 0 0; padding: 9px 14px; font-size: 13px; }
+    .tab svg { width: 16px; height: 16px; color: var(--amber); }
+    p.note { color: var(--muted); max-width: 40em; }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="96 96 320 340">
+      <path fill="currentColor" fill-rule="evenodd" d="M140 404 V232 A120 120 0 0 1 380 232 V404z M198 404 V240 A84 84 0 0 1 366 240 V404z"/>
+      <path fill="currentColor" d="M300 226 C304 256 311 263 342 268 C311 273 304 280 300 310 C296 280 289 273 258 268 C289 263 296 256 300 226Z"/>
+      <path fill="currentColor" d="M198 420 H366 L330 436 H150z" opacity=".55"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0 C21.5 14 26 18.5 40 20 C26 21.5 21.5 26 20 40 C18.5 26 14 21.5 0 20 C14 18.5 18.5 14 20 0Z"/></symbol>
+  </svg>
+
+  <div class="hero">
+    <div class="wrap lock">
+      <img src="scene-icon.svg" alt="Scene app icon: a glowing arched door with a star inside">
+      <div class="rule" aria-hidden="true"></div>
+      <div class="word">scene.<svg aria-hidden="true"><use href="#star"/></svg></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>app icon on a home screen</h2>
+      <div class="phone" aria-label="The icon among other apps on a phone home screen">
+        <div class="app"><i></i>photos</div><div class="app"><i></i>maps</div><div class="app"><i></i>notes</div><div class="app"><i></i>music</div>
+        <div class="app"><i></i>clock</div><div class="app"><img src="scene-icon.svg" alt="">scene</div><div class="app"><i></i>mail</div><div class="app"><i></i>camera</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>flat mark, for small places</h2>
+      <div class="row">
+        <figure><div class="tile night"><svg><use href="#mark"/></svg></div><figcaption>night</figcaption></figure>
+        <figure><div class="tile ivory"><svg><use href="#mark"/></svg></div><figcaption>ivory</figcaption></figure>
+        <figure><div class="tile amber"><svg><use href="#mark"/></svg></div><figcaption>amber</figcaption></figure>
+        <figure><img src="scene-icon.svg" width="64" height="64" alt=""><figcaption>64 px</figcaption></figure>
+        <figure><img src="scene-icon.svg" width="32" height="32" alt=""><figcaption>32 px</figcaption></figure>
+        <figure><div class="tab"><svg><use href="#mark"/></svg>Scene · your people, close</div><figcaption>browser tab, 16 px</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>palette</h2>
+      <div class="sw">
+        <div style="background:var(--night);border:1px solid var(--line)">night #0E0F12</div>
+        <div style="background:var(--ivory);color:var(--night)">ivory #F7F5F0</div>
+        <div style="background:var(--amber);color:var(--night)">amber #FFB84D</div>
+        <div style="background:var(--blush);color:var(--night)">blush #C6928E</div>
+        <div style="background:var(--slate)">slate #6B7A8F</div>
+      </div>
+      <p class="note">Drawn from scratch as vector shapes, so it stays sharp at any size. The wordmark is set in Outfit for now; for the final logo the letters would be traced into shapes so it never depends on a font.</p>
+    </div>
+  </section>
+</body>
+</html>

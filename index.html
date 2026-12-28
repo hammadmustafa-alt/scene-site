@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scene · your people, close</title>
+  <meta name="description" content="Scene is a small, warm social app for you and the people you love. No rankings, no strangers’ opinions. A room of your own, and your people in it.">
+  <meta name="theme-color" content="#120d0a">
+  <meta property="og:title" content="Scene · your people, close">
+  <meta property="og:description" content="No rankings, no strangers’ opinions. A room of your own, and your people in it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <div class="hero" id="hero">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="glow low" aria-hidden="true"></div>
+    <div class="spot" aria-hidden="true"></div>
+    <div class="wrap">
+      <header class="top">
+        <a class="logo" href="./"><img class="door" src="door.png" alt="" width="40" height="40"><img src="logo.svg" alt="scene" width="125" height="28"></a>
+        <nav aria-label="Main">
+          <a href="#inside" class="hide-s">inside</a>
+          <a href="#values" class="hide-s">values</a>
+          <a href="privacy.html">privacy</a>
+        </nav>
+      </header>
+
+      <main class="hero-grid">
+        <div class="hero-text">
+          <h1>your people,<br><em>close.</em></h1>
+          <p class="lede">a room of your own, with your people in it. even when they’re in another city.</p>
+          <div class="stores">
+            <span class="store" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="18" r="1.2" fill="currentColor"/></svg>
+              iPhone <small>· soon</small>
+            </span>
+            <span class="store ghost" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Android <small>· soon</small>
+            </span>
+          </div>
+          <p class="note">free · made in Pakistan</p>
+        </div>
+
+        <div class="stage" aria-label="A cosy drawn room: friends on a sofa watching something, fairy lights, and a window showing Lahore's sky right now" role="img">
+          <svg id="room" viewBox="20 40 360 350" aria-hidden="true"></svg>
+          <div class="toasts" aria-hidden="true"></div>
+          <div class="clock" aria-hidden="true"><i></i><span id="clock">Lahore</span></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="band" aria-label="What you won't find here: follower counts, view counts, trending lists, endless feeds, strangers' opinions, selling your data">
+    <div class="track" aria-hidden="true"></div>
+  </div>
+
+  <section id="inside">
+    <div class="wrap">
+      <h2 class="rv">like hanging out with your <em>favourite people.</em></h2>
+      <div class="tiles">
+        <article class="tile rv">
+          <div class="vis aud">
+            <div class="seg"><b></b><span>friends</span><span>family</span><span>everyone</span></div>
+            <div class="post">
+              <p>results day. pray for me</p>
+              <div class="faces" id="faces"></div>
+            </div>
+          </div>
+          <h3>you pick who sees it</h3>
+          <p>friends, family or everyone. per post.</p>
+        </article>
+
+        <article class="tile rv">
+          <div class="vis boost">
+            <div class="flames" id="flames"></div>
+            <div class="who" id="who">sara liked this</div>
+          </div>
+          <h3>likes with names on</h3>
+          <p>names, not numbers. nothing gets ranked.</p>
+        </article>
+
+        <article class="tile rv">
+          <div class="vis nod">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <g class="head">
+                <circle cx="60" cy="60" r="38" fill="#ffd27a"/>
+                <circle cx="47" cy="56" r="4.5" fill="#1b1511"/>
+                <circle cx="73" cy="56" r="4.5" fill="#1b1511"/>
+                <path d="M48 72 q12 9 24 0" stroke="#1b1511" stroke-width="4" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+            <span class="tag">mama nodded</span>
+          </div>
+          <h3>nods</h3>
+          <p>a quiet “i see you”. only you ever know.</p>
+        </article>
+
+        <article class="tile rv">
+          <div class="vis cities" id="cities"></div>
+          <h3>your window, your city</h3>
+          <p>your room’s sky matches home, live.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="values">
+    <div class="wrap">
+      <h2 class="rv">together, <em>not measured.</em></h2>
+      <div class="vals">
+        <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="21" width="28" height="20" rx="5" fill="currentColor"/><path d="M16 21v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>privacy</b><p>no GPS, no contacts, never sold.</p></div>
+        <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="30" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>connection</b><p>your people, here and abroad.</p></div>
+        <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="currentColor"/></svg><b>being real</b><p>no bots, no fake hype.</p></div>
+        <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34h32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M14 34c0-8 4-14 10-14s10 6 10 14" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>humble</b><p>no counts, no leaderboards.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="narrow">
+      <h2 class="big rv">come <em>in.</em></h2>
+      <p class="sub rv">it takes like 20 seconds.</p>
+      <div class="stores rv">
+        <span class="store" aria-disabled="true">iPhone <small>· soon</small></span>
+        <span class="store ghost" aria-disabled="true">Android <small>· soon</small></span>
+      </div>
+      <p class="note">13 and up. under-18s and adults get separate scenes.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Scene</span>
+      <nav aria-label="Legal">
+        <a href="privacy.html">privacy policy</a>
+        <a href="terms.html">terms</a>
+        <a href="safety.html">safety</a>
+        <a href="delete-account.html">delete your account</a>
+        <a href="support.html">help</a>
+      </nav>
+    </div>
+  </footer>
+
+<script>
+{
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---- sky for a city's local hour ----
+  const hourIn = tz => {
+    const p = new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+    const g = t => +p.find(x => x.type === t).value;
+    return g('hour') % 24 + g('minute') / 60;
+  };
+  const timeIn = tz => new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' }).format(new Date()).toLowerCase().replace(' ', '');
+  const sky = h =>
+    h < 5 || h >= 20 ? { a: '#0a0f2e', b: '#2a2160', night: 1 } :
+    h < 7 ? { a: '#4b3b7a', b: '#ff9e7a' } :
+    h < 17 ? { a: '#4aa8ff', b: '#bfe4ff', sun: 1 } :
+    { a: '#7a3e8f', b: '#ff8a5c' };
+
+  // ---- the room, drawn in isometric ----
+  const P = (a, b, z = 0) => [200 + a - b, 210 + 0.5 * a + 0.5 * b - z];
+  const pts = l => l.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ');
+  const poly = (l, f, x = '') => `<polygon points="${pts(l)}" fill="${f}" ${x}/>`;
+  const box = (a, b, z, w, d, h, top, l, r) =>
+    poly([P(a, b + d, z), P(a + w, b + d, z), P(a + w, b + d, z + h), P(a, b + d, z + h)], l) +
+    poly([P(a + w, b, z), P(a + w, b + d, z), P(a + w, b + d, z + h), P(a + w, b, z + h)], r) +
+    poly([P(a, b, z + h), P(a + w, b, z + h), P(a + w, b + d, z + h), P(a, b + d, z + h)], top);
+
+  const lah = sky(hourIn('Asia/Karachi'));
+  let s = `<defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${lah.a}"/><stop offset="1" stop-color="${lah.b}"/></linearGradient>
+    <radialGradient id="lg"><stop offset="0" stop-color="#ffb070" stop-opacity=".55"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
+    <radialGradient id="tv"><stop offset="0" stop-color="#7cc7ff" stop-opacity=".35"/><stop offset="1" stop-color="#7cc7ff" stop-opacity="0"/></radialGradient>
+  </defs>`;
+  // walls + floor
+  s += poly([P(0, 160), P(0, 0), P(0, 0, 150), P(0, 160, 150)], '#3b2c23');
+  s += poly([P(0, 0), P(160, 0), P(160, 0, 150), P(0, 0, 150)], '#2f231c');
+  s += poly([P(0, 0), P(160, 0), P(160, 160), P(0, 160)], '#241a14');
+  // rug
+  s += poly([P(50, 30), P(150, 30), P(150, 140), P(50, 140)], '#5b3a6e');
+  s += poly([P(60, 40), P(140, 40), P(140, 130), P(60, 130)], 'none', 'stroke="#ff8fb1" stroke-width="2" stroke-dasharray="6 5" opacity=".6"');
+  // window on the right wall, live Lahore sky
+  s += `<g transform="matrix(1,.5,0,1,200,210)">
+    <rect x="38" y="-128" width="78" height="76" rx="3" fill="#1b1511"/>
+    <rect x="42" y="-124" width="70" height="68" fill="url(#sk)"/>
+    ${lah.night ? '<circle cx="96" cy="-108" r="7" fill="#fff4d6"/><circle cx="100" cy="-111" r="6" fill="' + lah.a + '"/>' + [[52, -116], [70, -104], [84, -120], [60, -96]].map(([x, y]) => `<circle class="tw" cx="${x}" cy="${y}" r="1" fill="#fff"/>`).join('') : ''}
+    ${lah.sun ? '<circle cx="94" cy="-106" r="8" fill="#fff1b0"/>' : ''}
+    ${[[42, 14, 30], [56, 10, 40], [66, 16, 24], [82, 9, 46], [91, 12, 30], [103, 9, 38]].map(([x, w, h]) => `<rect x="${x}" y="${-56 - h}" width="${w}" height="${h}" fill="#1a1230" opacity=".9"/>`).join('')}
+    ${[[46, -78], [59, -88], [61, -70], [85, -90], [86, -76], [95, -68], [106, -84]].map(([x, y]) => `<rect class="lit" x="${x}" y="${y}" width="3" height="3" fill="#ffd27a"/>`).join('')}
+    <path d="M77 -124v68M42 -90h70" stroke="#1b1511" stroke-width="3"/>
+    <path d="M30 -132q8 40 2 82l10 0q-4-40 0-82z" fill="#ff8fb1" opacity=".85"/>
+    <path d="M124 -132q-8 40 -2 82l-10 0q4-40 0-82z" fill="#ff8fb1" opacity=".85"/>
+  </g>`;
+  // poster on the left wall
+  s += `<g transform="matrix(1,-.5,0,1,200,210)">
+    <rect x="-150" y="-128" width="30" height="40" fill="#ffd27a"/><circle cx="-135" cy="-112" r="8" fill="#ff6a5c"/>
+    <rect x="-150" y="-84" width="30" height="5" fill="#1b1511" opacity=".4"/>
+  </g>`;
+  // tv on the left wall + glow
+  s += `<ellipse cx="${P(40, 85)[0]}" cy="${P(40, 85)[1]}" rx="90" ry="45" fill="url(#tv)" class="flick"/>`;
+  s += box(0, 55, 0, 16, 60, 26, '#4a382c', '#3a2b22', '#2e221b');
+  s += poly([P(1, 50, 46), P(1, 120, 46), P(1, 120, 96), P(1, 50, 96)], '#0d0a14');
+  s += poly([P(1, 54, 49), P(1, 116, 49), P(1, 116, 93), P(1, 54, 93)], '#3f7fd6', 'class="screen"');
+  // floor lamp, back corner
+  s += `<circle cx="${P(18, 18, 100)[0]}" cy="${P(18, 18, 100)[1]}" r="95" fill="url(#lg)" class="breathe"/>`;
+  s += `<path d="M${pts([P(18, 18, 0)])} L${pts([P(18, 18, 92)])}" stroke="#1b1511" stroke-width="3"/>`;
+  s += `<path d="M${P(18, 18, 112)[0] - 9},${P(18, 18, 112)[1]} h18 l7 20 h-32z" fill="#ffd27a"/>`;
+  // fairy lights along the top of both walls
+  for (let i = 0; i <= 16; i++) {
+    const t = i * 10, sag = Math.sin((i % 4) / 4 * Math.PI) * 7;
+    const [x1, y1] = P(0, 160 - t, 140 - sag), [x2, y2] = P(t, 0, 140 - sag);
+    const c = ['#ffd27a', '#ff8fb1', '#7cc7ff', '#ffb070'][i % 4];
+    s += `<circle class="fl" style="animation-delay:-${i * .37}s" cx="${x1}" cy="${y1}" r="2.6" fill="${c}"/><circle class="fl" style="animation-delay:-${i * .53}s" cx="${x2}" cy="${y2}" r="2.6" fill="${c}"/>`;
+  }
+  // plant
+  s += box(138, 6, 0, 14, 14, 16, '#7a4a32', '#a8643f', '#8c5234');
+  s += [[-8, -30], [6, -36], [-2, -44], [10, -24], [-12, -20]].map(([dx, dy], i) => { const [x, y] = P(145, 13, 16); return `<ellipse cx="${x + dx}" cy="${y + dy + 10}" rx="7" ry="13" transform="rotate(${dx * 2} ${x + dx} ${y + dy + 10})" fill="${i % 2 ? '#5fa36a' : '#7cc48a'}"/>`; }).join('');
+  // sofa facing the tv, friends on it
+  s += box(92, 42, 0, 44, 86, 22, '#ff8a6b', '#d9614c', '#c4553f');
+  s += box(92, 42, 22, 44, 8, 14, '#ff9a7c', '#d9614c', '#c4553f');
+  const friends = [['#7cc7ff', 58, '#1b1511'], ['#ffd27a', 84, '#3b2418'], ['#b9a0ff', 110, '#1b1511']];
+  s += friends.map(([c, b, hair], i) => { const [x, y] = P(108, b, 58); return `<g class="bob" style="animation-delay:-${i * .8}s"><circle cx="${x}" cy="${y}" r="13" fill="${c}"/><path d="M${x - 13},${y - 2} a13 13 0 0 1 26 0 q-13 -7 -26 0z" fill="${hair}"/><circle cx="${x - 7}" cy="${y + 1}" r="1.8" fill="#1b1511"/><circle cx="${x - 1}" cy="${y + 1}" r="1.8" fill="#1b1511"/></g>`; }).join('');
+  s += box(92, 120, 22, 44, 8, 14, '#ff9a7c', '#d9614c', '#c4553f');
+  s += box(126, 42, 22, 12, 86, 30, '#ff9a7c', '#e06a52', '#c4553f');
+  document.getElementById('room').innerHTML = s;
+
+  // ---- live clock under the room ----
+  const tick = () => document.getElementById('clock').textContent = `Lahore, ${timeIn('Asia/Karachi')}. that’s the sky in the window`;
+  tick(); setInterval(tick, 30000);
+
+  // ---- little things happening in the room ----
+  const msgs = ['zara dropped in', 'ali liked your post', 'mama nodded', 'hina: omg same', 'your cousin in toronto dropped in', 'sara: ordering chai?'];
+  const host = document.querySelector('.toasts');
+  let m = 0;
+  const toast = () => {
+    const el = document.createElement('span');
+    el.className = 'toast';
+    el.textContent = msgs[m++ % msgs.length];
+    el.style.left = (8 + (m * 23) % 46) + '%';
+    host.appendChild(el);
+    setTimeout(() => el.remove(), 5200);
+  };
+  toast(); if (!calm) setInterval(toast, 2600);
+
+  // ---- band of things you won't find ----
+  const nots = ['follower counts', 'view counts', 'trending', 'endless feeds', 'strangers’ opinions', 'selling your data', 'influencer rankings'];
+  const row = nots.map(n => `<span><s>${n}</s><i>✕</i></span>`).join('');
+  document.querySelector('.band .track').innerHTML = `<p class="lbl">not here:</p>${row}${row}`;
+
+  // ---- who sees it ----
+  const sets = {
+    friends: [['z', '#7cc7ff'], ['a', '#ffd27a'], ['h', '#b9a0ff'], ['s', '#ff8fb1']],
+    family: [['ammi', '#ffb070'], ['abu', '#7cc48a'], ['khala', '#ff8fb1']],
+    everyone: [['z', '#7cc7ff'], ['ammi', '#ffb070'], ['a', '#ffd27a'], ['abu', '#7cc48a'], ['h', '#b9a0ff'], ['+', '#3b2c23']],
+  };
+  const keys = Object.keys(sets), seg = document.querySelector('.seg'), faces = document.getElementById('faces');
+  let k = 0;
+  const showAud = () => {
+    const key = keys[k % 3];
+    seg.style.setProperty('--i', k % 3);
+    seg.querySelectorAll('span').forEach((e, i) => e.classList.toggle('on', i === k % 3));
+    faces.innerHTML = sets[key].map(([l, c]) => `<i style="background:${c}">${l.length > 1 ? l[0] : l}</i>`).join('') + `<small>${key === 'everyone' ? 'everyone you’re connected to' : 'only ' + key}</small>`;
+    k++;
+  };
+  showAud(); if (!calm) setInterval(showAud, 2400);
+
+  // ---- likes: a heart lights for every person ----
+  const fl = document.getElementById('flames'), who = document.getElementById('who');
+  const flame = '<svg viewBox="0 0 20 26"><path d="M10 23C4 18 1 14 1 9.500a4.800 4.800 0 0 1 9-2.300 4.800 4.800 0 0 1 9 2.300C19 14 16 18 10 23z"/></svg>';
+  const names = ['sara', 'ali', 'hina', 'zara', 'omar'];
+  fl.innerHTML = names.map((_, i) => `<b${i ? ' class="gone"' : ''}>${flame}</b>`).join('');
+  let lit = 1;
+  const boost = () => {
+    lit = lit % names.length + 1;
+    [...fl.children].forEach((b, i) => b.classList.toggle('gone', i >= lit));
+    who.textContent = `${names[lit - 1]} liked this`;
+    who.classList.remove('pop'); void who.offsetWidth; who.classList.add('pop');
+  };
+  if (!calm) setInterval(boost, 1700);
+
+  // ---- city windows ----
+  const cities = [['Lahore', 'Asia/Karachi'], ['Dubai', 'Asia/Dubai'], ['London', 'Europe/London'], ['Toronto', 'America/Toronto']];
+  const drawCities = () => document.getElementById('cities').innerHTML = cities.map(([n, tz]) => {
+    const k = sky(hourIn(tz));
+    return `<div class="win" style="--a:${k.a};--b:${k.b}">${k.night ? '<i class="moon"></i>' : k.sun ? '<i class="sun"></i>' : '<i class="sun low"></i>'}<span>${n}<br><b>${timeIn(tz)}</b></span></div>`;
+  }).join('');
+  drawCities(); setInterval(drawCities, 60000);
+
+  // ---- spotlight that follows the pointer ----
+  const hero = document.getElementById('hero');
+  if (matchMedia('(pointer: fine)').matches && !calm) hero.addEventListener('pointermove', e => {
+    const r = hero.getBoundingClientRect();
+    hero.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  });
+
+  // ---- reveal on scroll ----
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
