@@ -44,13 +44,13 @@
               Android <small>· soon</small>
             </span>
           </div>
-          <p class="note">free · made in Pakistan</p>
+          <p class="note">free</p>
         </div>
 
-        <div class="stage" aria-label="A cosy drawn room: friends on a sofa watching something, fairy lights, and a window showing Lahore's sky right now" role="img">
+        <div class="stage" aria-label="A cosy drawn room: friends on a sofa watching something, fairy lights, and a window showing your sky right now" role="img">
           <svg id="room" viewBox="20 40 360 350" aria-hidden="true"></svg>
           <div class="toasts" aria-hidden="true"></div>
-          <div class="clock" aria-hidden="true"><i></i><span id="clock">Lahore</span></div>
+          <div class="clock" aria-hidden="true"><i></i><span id="clock">your sky</span></div>
         </div>
       </main>
     </div>
@@ -86,19 +86,39 @@
         </article>
 
         <article class="tile rv">
-          <div class="vis nod">
+          <div class="vis lock">
             <svg viewBox="0 0 120 120" aria-hidden="true">
-              <g class="head">
-                <circle cx="60" cy="60" r="38" fill="#ffd27a"/>
-                <circle cx="47" cy="56" r="4.5" fill="#1b1511"/>
-                <circle cx="73" cy="56" r="4.5" fill="#1b1511"/>
-                <path d="M48 72 q12 9 24 0" stroke="#1b1511" stroke-width="4" fill="none" stroke-linecap="round"/>
-              </g>
+              <rect x="30" y="14" width="60" height="96" rx="6" fill="#5b3a6e"/>
+              <rect x="38" y="24" width="44" height="30" rx="4" fill="#7a4a8c"/><rect x="38" y="62" width="44" height="40" rx="4" fill="#7a4a8c"/>
+              <path d="M22 110h76" stroke="#ffb070" stroke-width="4" stroke-linecap="round"/>
+              <g class="pad"><path d="M51 66v-7a9 9 0 0 1 18 0v7" fill="none" stroke="#ffd27a" stroke-width="5"/><rect x="45" y="65" width="30" height="24" rx="6" fill="#ffd27a"/><circle cx="60" cy="77" r="3.500" fill="#1b1511"/></g>
             </svg>
-            <span class="tag">mama nodded</span>
+            <span class="tag">just you and hina</span>
           </div>
-          <h3>nods</h3>
-          <p>a quiet “i see you”. only you ever know.</p>
+          <h3>lock the door</h3>
+          <p>got company? nobody else can walk in.</p>
+        </article>
+
+        <article class="tile rv">
+          <div class="vis draw">
+            <svg viewBox="0 0 200 150" aria-hidden="true">
+              <rect x="14" y="10" width="172" height="130" rx="10" fill="#fff6e6"/>
+              <path pathLength="1" d="M36 112q24-34 44-6t44-8 40 2" stroke="#7cc48a"/>
+              <path pathLength="1" style="animation-delay:.5s" d="M66 88V58l24-18 24 18v30" stroke="#ff8a6b"/>
+              <path pathLength="1" style="animation-delay:1s" d="M150 62c-9-7-14-12-14-18a7 7 0 0 1 14-3 7 7 0 0 1 14 3c0 6-5 11-14 18z" stroke="#ff8fb1"/>
+            </svg>
+          </div>
+          <h3>draw together</h3>
+          <p>same paper, same time. hang it on the wall.</p>
+        </article>
+
+        <article class="tile rv">
+          <div class="vis book">
+            <div class="snap" style="--r:-7deg;--c:#7cc7ff">eid at nani’s</div>
+            <div class="snap" style="--r:5deg;--c:#ffd27a">3am chai</div>
+          </div>
+          <h3>scrapbooks</h3>
+          <p>photos and notes, just for the people you pick.</p>
         </article>
 
         <article class="tile rv">
@@ -114,7 +134,7 @@
     <div class="wrap">
       <h2 class="rv">together, <em>not measured.</em></h2>
       <div class="vals">
-        <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="21" width="28" height="20" rx="5" fill="currentColor"/><path d="M16 21v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>privacy</b><p>no GPS, no contacts, never sold.</p></div>
+        <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="21" width="28" height="20" rx="5" fill="currentColor"/><path d="M16 21v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>privacy</b><p>no tracking, no reading your contacts, never sold.</p></div>
         <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="30" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>connection</b><p>your people, here and abroad.</p></div>
         <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="currentColor"/></svg><b>being real</b><p>no bots, no fake hype.</p></div>
         <div class="val rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34h32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M14 34c0-8 4-14 10-14s10 6 10 14" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>humble</b><p>no counts, no leaderboards.</p></div>
@@ -136,7 +156,7 @@
 
   <footer>
     <div class="wrap">
-      <span>© 2026 Scene</span>
+      <span>© 2027 Scene</span>
       <nav aria-label="Legal">
         <a href="privacy.html">privacy policy</a>
         <a href="terms.html">terms</a>
@@ -173,7 +193,9 @@
     poly([P(a + w, b, z), P(a + w, b + d, z), P(a + w, b + d, z + h), P(a + w, b, z + h)], r) +
     poly([P(a, b, z + h), P(a + w, b, z + h), P(a + w, b + d, z + h), P(a, b + d, z + h)], top);
 
-  const lah = sky(hourIn('Asia/Karachi'));
+  // The window shows the visitor's own sky.
+  const here = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+  const lah = sky(hourIn(here));
   let s = `<defs>
     <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${lah.a}"/><stop offset="1" stop-color="${lah.b}"/></linearGradient>
     <radialGradient id="lg"><stop offset="0" stop-color="#ffb070" stop-opacity=".55"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
@@ -186,7 +208,7 @@
   // rug
   s += poly([P(50, 30), P(150, 30), P(150, 140), P(50, 140)], '#5b3a6e');
   s += poly([P(60, 40), P(140, 40), P(140, 130), P(60, 130)], 'none', 'stroke="#ff8fb1" stroke-width="2" stroke-dasharray="6 5" opacity=".6"');
-  // window on the right wall, live Lahore sky
+  // window on the right wall, live sky
   s += `<g transform="matrix(1,.5,0,1,200,210)">
     <rect x="38" y="-128" width="78" height="76" rx="3" fill="#1b1511"/>
     <rect x="42" y="-124" width="70" height="68" fill="url(#sk)"/>
@@ -232,11 +254,11 @@
   document.getElementById('room').innerHTML = s;
 
   // ---- live clock under the room ----
-  const tick = () => document.getElementById('clock').textContent = `Lahore, ${timeIn('Asia/Karachi')}. that’s the sky in the window`;
+  const tick = () => document.getElementById('clock').textContent = `${timeIn(here)}. that’s your sky in the window`;
   tick(); setInterval(tick, 30000);
 
   // ---- little things happening in the room ----
-  const msgs = ['zara dropped in', 'ali liked your post', 'mama nodded', 'hina: omg same', 'your cousin in toronto dropped in', 'sara: ordering chai?'];
+  const msgs = ['zara dropped in', 'ali liked your post', 'hina is drawing. join in?', 'hina: omg same', 'your cousin in toronto dropped in', 'sara: ordering chai?'];
   const host = document.querySelector('.toasts');
   let m = 0;
   const toast = () => {
@@ -286,7 +308,7 @@
   if (!calm) setInterval(boost, 1700);
 
   // ---- city windows ----
-  const cities = [['Lahore', 'Asia/Karachi'], ['Dubai', 'Asia/Dubai'], ['London', 'Europe/London'], ['Toronto', 'America/Toronto']];
+  const cities = [['Lahore', 'Asia/Karachi'], ['London', 'Europe/London'], ['Toronto', 'America/Toronto'], ['Sydney', 'Australia/Sydney']];
   const drawCities = () => document.getElementById('cities').innerHTML = cities.map(([n, tz]) => {
     const k = sky(hourIn(tz));
     return `<div class="win" style="--a:${k.a};--b:${k.b}">${k.night ? '<i class="moon"></i>' : k.sun ? '<i class="sun"></i>' : '<i class="sun low"></i>'}<span>${n}<br><b>${timeIn(tz)}</b></span></div>`;
